@@ -110,7 +110,7 @@ The site offers to add it when you connect.
 
 ## Token
 
-$STOCKING is the STOCKING token on Robinhood Chain. It launches on Pons; the contract address is announced on https://stockingclaus.xyz/token at launch. It has no promised value. Token features (no keeper tip for holders, several rules per wallet) are Concept; StockingKeeper's code does not read the token.
+$STOCKING is the STOCKING token on Robinhood Chain. It launched on Pons. Contract address: `0x7045cab4127c62627db0835b535b54bcd6008ddc`, the only one, also shown on https://stockingclaus.xyz/token. It has no promised value. Token features (no keeper tip for holders, several rules per wallet) are Concept; StockingKeeper's code does not read the token.
 
 ## Deploy your own
 

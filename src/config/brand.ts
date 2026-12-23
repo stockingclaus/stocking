@@ -3,7 +3,7 @@
 // and every explorer link derive from it. Anything that is not a 0x + 40 hex address is treated as "not launched yet".
 
 /** Contract address of $STOCKING on Robinhood Chain. "TBA" until the token exists: anything that is not 0x + 40 hex reads as not launched. */
-const CA: string = "TBA";
+const CA: string = "0x7045cab4127c62627db0835b535b54bcd6008ddc";
 
 /**
  * True once the domain serves this site. While false, pages carry noindex.
